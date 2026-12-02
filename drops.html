@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'">
+  <title>Drops | Studio 808</title>
+  <meta name="description" content="Photos from every Studio 808 clothing drop.">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="assets/logo/studio808-logo-navy.png" alt="Studio 808 home"></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="drops.html" class="active">Drops</a>
+      <a href="logo-kit.html">Logo Kit</a>
+      <a href="work-with-us.html">Work With Us</a>
+      <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h1>Drops</h1>
+      <p>Photos from each of our clothing releases. Use the buttons to show one drop at a time.</p>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="drop03">Drop 03: 808 Nights</button>
+        <button class="filter" data-filter="drop02">Drop 02: Westside</button>
+        <button class="filter" data-filter="drop01">Drop 01: Lake Shore</button>
+      </div>
+      <div class="grid">
+        <div class="item" data-drop="drop03">
+          <img src="assets/gallery/drop03-01.jpg" alt="808 Bass Hoodie" loading="lazy" width="800" height="1000">
+          <p class="item-name">808 Bass Hoodie</p>
+          <p class="item-drop">Drop 03: 808 Nights</p>
+        </div>
+        <div class="item" data-drop="drop03">
+          <img src="assets/gallery/drop03-02.jpg" alt="Low End Tee" loading="lazy" width="800" height="1000">
+          <p class="item-name">Low End Tee</p>
+          <p class="item-drop">Drop 03: 808 Nights</p>
+        </div>
+        <div class="item" data-drop="drop03">
+          <img src="assets/gallery/drop03-03.jpg" alt="Drum Pad Cap" loading="lazy" width="800" height="1000">
+          <p class="item-name">Drum Pad Cap</p>
+          <p class="item-drop">Drop 03: 808 Nights</p>
+        </div>
+        <div class="item" data-drop="drop02">
+          <img src="assets/gallery/drop02-01.jpg" alt="Sunset Blvd Tee" loading="lazy" width="800" height="1000">
+          <p class="item-name">Sunset Blvd Tee</p>
+          <p class="item-drop">Drop 02: Westside</p>
+        </div>
+        <div class="item" data-drop="drop02">
+          <img src="assets/gallery/drop02-02.jpg" alt="Venice Board Shorts" loading="lazy" width="800" height="1000">
+          <p class="item-name">Venice Board Shorts</p>
+          <p class="item-drop">Drop 02: Westside</p>
+        </div>
+        <div class="item" data-drop="drop02">
+          <img src="assets/gallery/drop02-03.jpg" alt="Westside Work Shirt" loading="lazy" width="800" height="1000">
+          <p class="item-name">Westside Work Shirt</p>
+          <p class="item-drop">Drop 02: Westside</p>
+        </div>
+        <div class="item" data-drop="drop01">
+          <img src="assets/gallery/drop01-01.jpg" alt="Lake Shore Windbreaker" loading="lazy" width="800" height="1000">
+          <p class="item-name">Lake Shore Windbreaker</p>
+          <p class="item-drop">Drop 01: Lake Shore</p>
+        </div>
+        <div class="item" data-drop="drop01">
+          <img src="assets/gallery/drop01-02.jpg" alt="Six Star Tee" loading="lazy" width="800" height="1000">
+          <p class="item-name">Six Star Tee</p>
+          <p class="item-drop">Drop 01: Lake Shore</p>
+        </div>
+        <div class="item" data-drop="drop01">
+          <img src="assets/gallery/drop01-03.jpg" alt="Lake Effect Hoodie" loading="lazy" width="800" height="1000">
+          <p class="item-name">Lake Effect Hoodie</p>
+          <p class="item-drop">Drop 01: Lake Shore</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Studio 808 &middot; Chicago / Los Angeles</p>
+      <p class="small">Studio 808 is a fictional brand made by Bria and Naomie Mwange for BUS 4625 at Seattle Pacific University.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

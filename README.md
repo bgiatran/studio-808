@@ -13,8 +13,8 @@ A static brand hub site for Studio 808, a fictional streetwear label and creativ
 1. Create a new **public** repository on GitHub, e.g. `studio-808`.
 2. Upload everything in this folder (keep the folder structure) and commit.
 3. Go to **Settings → Pages**, set Source to **Deploy from a branch**, choose `main` and `/ (root)`, then click **Save**.
-4. Wait about a minute. The site will be at `https://bgiatran.github.io/studio-808/`.
-5. On the same page, check **Enforce HTTPS**.
+4. Wait about a minute. The site will be at https://bgiatran.github.io/studio-808/
+6. On the same page, check **Enforce HTTPS**.
 
 ## 2. Connect the project request form (Formspree)
 

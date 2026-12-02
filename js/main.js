@@ -31,15 +31,25 @@ if (form) {
   form.addEventListener("submit", function (event) {
     event.preventDefault();
 
-    let missing = false;
+    const problems = [];
     form.querySelectorAll("input, select, textarea").forEach(function (field) {
       if (field.name === "_gotcha" || field.type === "hidden") return;
       const bad = !field.checkValidity();
       field.setAttribute("aria-invalid", bad);
-      if (bad) missing = true;
+      if (bad) {
+        if (field.id === "details") {
+          problems.push("Project details needs at least 20 characters");
+        } else if (field.id === "consent") {
+          problems.push("check the box at the bottom");
+        } else if (field.type === "email") {
+          problems.push("enter a valid email");
+        } else {
+          problems.push("fill in " + form.querySelector('label[for="' + field.id + '"]').textContent.replace("*", "").trim());
+        }
+      }
     });
-    if (missing) {
-      statusText.textContent = "Please fill in the fields marked in red.";
+    if (problems.length > 0) {
+      statusText.textContent = "Please fix the fields in red: " + problems.join(", ") + ".";
       statusText.className = "err";
       return;
     }
